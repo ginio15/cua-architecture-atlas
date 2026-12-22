@@ -38,7 +38,8 @@ flowchart LR
 | **Vercel Sandbox** (`vercel/sandbox`) | MicroVM Infrastructure | Pairs with AI SDK Computer Use + Xvnc/noVNC | Isolated Firecracker Linux microVMs w/ snapshot/restore | VM boundary, port exposition, ephemeral FS | [GitHub](https://github.com/vercel/sandbox) |
 | **NVIDIA NOCA** (`NVIDIA/NOCA`) | Sandboxed CUA Harness | Target-side HTTPS controllers (AX + CDP + Shell + Vision) | Go CLI + Python agent inside `OpenShell` sandbox | **Observation-bound OCC** (rejects stale `obs_id` actions), proposal vs. authority split | [GitHub](https://github.com/NVIDIA/NOCA) |
 | **Cua** (`trycua/cua`) | CUA 2.0 Driver & Cloud | Native GUI + browser over CLI & MCP | Background window delivery + Apple Silicon cloud sandboxes | Non-focus-stealing background execution | [GitHub](https://github.com/trycua/cua) |
-| **SkyGate** (`ginio15/skygate`) | Streaming CUA Control Plane | Hybrid `@ref` + VLM pixel fusion + SHA-256 `state_digest` | In-process Python SDK + `stdio` MCP (`~11 µs/decision`) | OCC drift/layout-shift guard, human preemption, Guidance SVG downgrade, speculative tail-cancel | [GitHub](https://github.com/ginio15/skygate) |
+| **SkyGate** (`ginio15/skygate` v0.2.0) | Streaming CUA Control Plane (Python) | Hybrid `@ref` + VLM pixel fusion + 128-bit perceptual ROI `dHash` + CDP/macOS AX | In-process Python SDK + `stdio` MCP + HTML5 Inspector (`~12 µs/decision`) | OCC drift/layout-shift/ROI guard, human preemption, Guidance SVG downgrade, speculative tail-cancel | [GitHub](https://github.com/ginio15/skygate) |
+| **SkySandbox** (`ginio15/skysandbox` v0.1.0) | MicroVM CUA Orchestrator (TypeScript) | `agent-desktop` v2.7 recursive `RefMap` + OpenAI `computer_call` pixel-to-`@ref` fusion | Zero-dep TypeScript ESM for `@vercel/sandbox` Firecracker microVMs | Auto pre-destructive microVM snapshot checkpointing, SHA-256 ledger, 1-call `rollback()`, `--stdin` redaction | [GitHub](https://github.com/ginio15/skysandbox) |
 | **UI-TARS-1.5 / UI-TARS-2** | Open-Weight Native GUI VLA | End-to-end screenshot -> multi-turn RL action DSL (`start_box`) | Local vLLM / MLX / `UI-TARS-desktop` | Chain-of-Thought + multi-turn RL (`arXiv:2509.02544`) | [GitHub](https://github.com/bytedance/UI-TARS) |
 | **Holo1 / Holo1.5** | Open-Weight Action VLM | Native 4K (`3840×2160`) UI grounding via GRPO (`Qwen2.5-VL` base) | Hugging Face `transformers` (`3B`/`7B`/`72B`) | High-res localization for web/desktop agents | [Hugging Face](https://huggingface.co/Hcompany) |
 | **OpenCUA & AgentNet** | Open CUA Training Stack | Large-scale cross-OS human demonstration trajectories + long CoT | Open-weight 32B/72B models + annotation harness | Reflective reasoning & OSWorld-Verified evals | Hugging Face / XLANG |
@@ -57,6 +58,10 @@ flowchart LR
    Dissecting NVIDIA NOCA's observation-bound Optimistic Concurrency Control (`NVIDIA/NOCA`), `OpenShell` proposal-vs-authority decoupling, async toast/modal layout-shift races, prompt injection via untrusted screen content, and how [`skygate`](https://github.com/ginio15/skygate) enforces sub-20µs runtime invariants.
 4. **[04 — Open-Weight Models, Datasets & 2026 Benchmarks](docs/open_models_and_benchmarks_2026.md)**
    Catalog of late-2026 Hugging Face GUI models (`UI-TARS-2`, `Holo1.5`, `OpenCUA`, `GroundNext`, `OmniParser`, `GUI-Owl`), arXiv literature (`OSWorld 2.0`, `SCALECUA`, `NorthCUA`, `CUA-Lite`, `OS-Helix`, `FoveaFocus`, `GUI-360°`), and reproducible evaluation harnesses.
+5. **[05 — Transactional MicroVM Checkpoint & Rollback with `@vercel/sandbox`](docs/microvm_checkpoint_rollback_with_vercel_sandbox.md)**
+   Firecracker microVM snapshot-stop-resume state machines, `agent-desktop` v2.7 recursive `RefMap` & `{ delivery, retry }` contracts, and 1-call rollback via [`ginio15/skysandbox`](https://github.com/ginio15/skysandbox).
+6. **[06 — Perceptual ROI Hashing (`dHash`) for Non-AX Canvas & Video Surfaces](docs/perceptual_roi_hashing_for_canvas_cua.md)**
+   128-bit dual-gradient perceptual `dHash` ROI drift guards for `<canvas>`, WebGL, Figma, and VNC streams plus *Eidolon* speculative speedup evaluation via [`ginio15/skygate`](https://github.com/ginio15/skygate) (`v0.2.0`).
 
 ---
 
