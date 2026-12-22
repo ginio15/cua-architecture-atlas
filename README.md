@@ -2,8 +2,13 @@
 
 **Systems Architecture Atlas & Comparative Field Guide to Modern Computer-Use Agents: Continuous Video/Audio Streaming (OpenAI Skydive & Open-Source Wave), Structural Accessibility `@ref` Drivers (Vercel Labs), Sandboxed Observation-Bound Controllers (NVIDIA NOCA), and Open-Weight GUI Grounding Models.**
 
+> **Live Interactive Explorer:** **[Explore the 2026 CUA Architecture Atlas → `https://ginio15.github.io/cua-architecture-atlas/`](https://ginio15.github.io/cua-architecture-atlas/)**
+> **Live Companion Playgrounds:** [**SkyGate `v0.6.0`** (`https://ginio15.github.io/skygate/`)](https://ginio15.github.io/skygate/) · [**SkySandbox `v0.2.0`** (`https://ginio15.github.io/skysandbox/`)](https://ginio15.github.io/skysandbox/)
+
+[![Live Explorer](https://img.shields.io/badge/Live_Explorer-cua--architecture--atlas-38bdf8.svg)](https://ginio15.github.io/cua-architecture-atlas/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Companion Runtime](https://img.shields.io/badge/Runtime-SkyGate-blue.svg)](https://github.com/ginio15/skygate)
+[![SkyGate v0.6.0](https://img.shields.io/badge/SkyGate-v0.6.0-blue.svg)](https://ginio15.github.io/skygate/)
+[![SkySandbox v0.2.0](https://img.shields.io/badge/SkySandbox-v0.2.0-purple.svg)](https://ginio15.github.io/skysandbox/)
 
 In late 2026, Computer-Use Agents (CUAs) crossed an architectural inflection point—moving away from brittle 3-second screenshot-turn polling loops toward four converging production patterns:
 
@@ -38,9 +43,9 @@ flowchart LR
 | **Vercel Sandbox** (`vercel/sandbox`) | MicroVM Infrastructure | Pairs with AI SDK Computer Use + Xvnc/noVNC | Isolated Firecracker Linux microVMs w/ snapshot/restore | VM boundary, port exposition, ephemeral FS | [GitHub](https://github.com/vercel/sandbox) |
 | **NVIDIA NOCA** (`NVIDIA/NOCA`) | Sandboxed CUA Harness | Target-side HTTPS controllers (AX + CDP + Shell + Vision) | Go CLI + Python agent inside `OpenShell` sandbox | **Observation-bound OCC** (rejects stale `obs_id` actions), proposal vs. authority split | [GitHub](https://github.com/NVIDIA/NOCA) |
 | **Cua** (`trycua/cua`) | CUA 2.0 Driver & Cloud | Native GUI + browser over CLI & MCP | Background window delivery + Apple Silicon cloud sandboxes | Non-focus-stealing background execution | [GitHub](https://github.com/trycua/cua) |
-| **SkyGate** (`ginio15/skygate` v0.2.0) | Streaming CUA Control Plane (Python) | Hybrid `@ref` + VLM pixel fusion + 128-bit perceptual ROI `dHash` + CDP/macOS AX | In-process Python SDK + `stdio` MCP + HTML5 Inspector (`~12 µs/decision`) | OCC drift/layout-shift/ROI guard, human preemption, Guidance SVG downgrade, speculative tail-cancel | [GitHub](https://github.com/ginio15/skygate) |
-| **SkySandbox** (`ginio15/skysandbox` v0.1.0) | MicroVM CUA Orchestrator (TypeScript) | `agent-desktop` v2.7 recursive `RefMap` + OpenAI `computer_call` pixel-to-`@ref` fusion | Zero-dep TypeScript ESM for `@vercel/sandbox` Firecracker microVMs | Auto pre-destructive microVM snapshot checkpointing, SHA-256 ledger, 1-call `rollback()`, `--stdin` redaction | [GitHub](https://github.com/ginio15/skysandbox) |
-| **UI-TARS-1.5 / UI-TARS-2** | Open-Weight Native GUI VLA | End-to-end screenshot -> multi-turn RL action DSL (`start_box`) | Local vLLM / MLX / `UI-TARS-desktop` | Chain-of-Thought + multi-turn RL (`arXiv:2509.02544`) | [GitHub](https://github.com/bytedance/UI-TARS) |
+| **SkyGate** (`ginio15/skygate` v0.6.0) | Streaming CUA Control Plane (Python) | Hybrid `@ref` + VLM pixel fusion + 128-bit perceptual ROI `dHash` + CDP/macOS AX | In-process Python SDK + `stdio` MCP + HTML5 Inspector (`~12 µs/decision`) | OCC drift/layout-shift/ROI guard, human preemption, Guidance SVG downgrade, speculative tail-cancel | [Live](https://ginio15.github.io/skygate/) · [GitHub](https://github.com/ginio15/skygate) |
+| **SkySandbox** (`ginio15/skysandbox` v0.2.0) | MicroVM CUA Orchestrator (TypeScript) | `agent-desktop` v2.7 recursive `RefMap` + OpenAI `computer_call` pixel-to-`@ref` fusion | Zero-dep TypeScript ESM + `stdio` MCP for `@vercel/sandbox` Firecracker microVMs | Auto pre-destructive microVM snapshot checkpointing, SHA-256 ledger, 1-call `rollback()`, `--stdin` redaction | [Live](https://ginio15.github.io/skysandbox/) · [GitHub](https://github.com/ginio15/skysandbox) |
+| **UI-TARS-1.5 / UI-TARS-2** | Open-Weight Native GUI VLA | End-to-end screenshot -> multi-turn RL action DSL (`start_box`) | Local vLLM / MLX serving + `UI-TARS-desktop` | Chain-of-Thought + multi-turn RL (`arXiv:2509.02544`) | [GitHub](https://github.com/bytedance/UI-TARS) |
 | **Holo1 / Holo1.5** | Open-Weight Action VLM | Native 4K (`3840×2160`) UI grounding via GRPO (`Qwen2.5-VL` base) | Hugging Face `transformers` (`3B`/`7B`/`72B`) | High-res localization for web/desktop agents | [Hugging Face](https://huggingface.co/Hcompany) |
 | **OpenCUA & AgentNet** | Open CUA Training Stack | Large-scale cross-OS human demonstration trajectories + long CoT | Open-weight 32B/72B models + annotation harness | Reflective reasoning & OSWorld-Verified evals | Hugging Face / XLANG |
 | **GroundNext / GroundCUA** | Open Grounding Model + Data | `ServiceNow/GroundNext-7B-V0` trained on `GroundCUA` | Open weights & dataset | Dense desktop control localization | Hugging Face |
