@@ -66,6 +66,7 @@ flowchart LR
 5. **[05 — Transactional MicroVM Checkpoint & Rollback with `@vercel/sandbox`](docs/microvm_checkpoint_rollback_with_vercel_sandbox.md)**
    Firecracker microVM snapshot-stop-resume state machines, `agent-desktop` v2.7 recursive `RefMap` & `{ delivery, retry }` contracts, and 1-call rollback via [`ginio15/skysandbox`](https://github.com/ginio15/skysandbox).
 6. **[06 — Perceptual ROI Hashing (`dHash`) for Non-AX Canvas & Video Surfaces](docs/perceptual_roi_hashing_for_canvas_cua.md)**
+7. **[Part 7 — 2026 CUA Threat Model & Red-Team Failure Matrix](docs/cua_threat_model_and_redteam_2026.md)** (TOCTOU layout shifts, indirect ARIA prompt injection, Unicode bidi spoofing, speculative burst cascades + reproducible benchmarks)
    128-bit dual-gradient perceptual `dHash` ROI drift guards for `<canvas>`, WebGL, Figma, and VNC streams plus *Eidolon* speculative speedup evaluation via [`ginio15/skygate`](https://github.com/ginio15/skygate) (`v0.2.0`).
 
 ---
