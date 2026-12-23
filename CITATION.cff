@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "2026 Computer-Use Agent (CUA) Systems Architecture Atlas"
+message: "If you cite this survey or comparative CUA architecture matrix, please use the metadata below."
+type: dataset
+authors:
+  - given-names: George
+    family-names: Iniotakis
+    email: giorgos.iniotakis@gmail.com
+repository-code: "https://github.com/ginio15/cua-architecture-atlas"
+url: "https://ginio15.github.io/cua-architecture-atlas/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
